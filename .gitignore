@@ -1,0 +1,6 @@
+myenv/
+__pycache__/
+artifacts/
+models/
+*.pyc
+.DS_Store
