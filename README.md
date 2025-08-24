@@ -1,28 +1,23 @@
-Perfect 👍 Here’s a **ready-to-use README.md** you can **copy–paste** directly into your project root, followed by the exact commands to push your project to GitHub.
-
----
-
-# 📄 Complete README.md
 
 ```markdown
-# 📧 Spam & Fake Message Detector
+ 📧 Spam & Fake Message Detector
 
 A machine learning project to classify **emails/SMS messages** as **Spam (Fake/Phishing)** or **Ham (Safe)**.  
 Built with **Python, scikit-learn, TF-IDF, Flask, and Streamlit**.
 
----
 
-## ✨ Features
+
+ ✨ Features
 - 🔍 **Message Classification** – Detect spam vs ham.
 - 📊 **Confidence Score** – Shows probability of being spam.
 - 🎨 **Modern UI** – Built with Streamlit for easy use.
 - 🌐 **REST API** – Flask API for integration with apps.
 - 🗂 **Modular Codebase** – Clean folder structure for training & deployment.
 
----
 
-## 📂 Project Structure
-```
+
+ 📂 Project Structure
+
 
 email-spam-fake-detector/
 ├── app\_streamlit.py       # Streamlit UI
@@ -39,7 +34,7 @@ email-spam-fake-detector/
 ├── artifacts/             # vectorizer.joblib, model.joblib (after training)
 └── models/
 
-````
+```
 
 ---
 
@@ -125,11 +120,9 @@ Do not rely on it as a sole protection mechanism against phishing or fraud.
 ## 👨‍💻 Author
 
 * **Your Name**
-* GitHub: [@YOUR\_USERNAME](https://github.com/YOUR_USERNAME)
+* GitHub: [@PAVANTECH-06](https://github.com/PAVANTECH-06)
 
 ````
-
----
 
 # ⚡ Commands to Push into GitHub
 
